@@ -10,7 +10,7 @@
     "render": "npm run prepare-assets && bash scripts/render.sh"
   },
   "devDependencies": {
-    "hyperframes": "0.9.23",
+    "hyperframes": "0.9.104",
     "sharp": "0.35.5",
     "three": "0.187.0"
   },
